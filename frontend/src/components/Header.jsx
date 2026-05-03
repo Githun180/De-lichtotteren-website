@@ -33,8 +33,9 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-20">
         <Link to="/" data-testid="logo-link" className="flex items-center gap-3 group">
-          <span className="font-serif italic text-brass text-xl tracking-wide">de</span>
-          <span className="font-serif text-white text-lg tracking-[0.25em] uppercase">Lichttoren</span>
+          <span className="font-serif italic text-brass text-base md:text-lg tracking-wide">Grand Café</span>
+          <span className="hidden sm:inline-block w-px h-5 bg-white/20" />
+          <span className="font-serif text-white text-sm md:text-base tracking-[0.25em] uppercase">de Lichttoren</span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-10">

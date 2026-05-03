@@ -15,9 +15,10 @@ export default function Admin() {
   return (
     <div className="min-h-screen bg-charcoal text-white">
       <header className="border-b border-white/5 px-6 md:px-12 py-6 flex items-center justify-between">
-        <div className="flex items-center gap-4">
-          <span className="font-serif italic text-brass text-xl">de</span>
-          <span className="font-serif tracking-[0.25em] uppercase">Lichttoren · Admin</span>
+        <div className="flex items-center gap-3">
+          <span className="font-serif italic text-brass text-base">Grand Café</span>
+          <span className="w-px h-5 bg-white/20" />
+          <span className="font-serif tracking-[0.25em] uppercase text-sm">de Lichttoren · Admin</span>
         </div>
         <button onClick={logout} data-testid="admin-logout" className="text-xs uppercase tracking-[0.25em] text-white/50 hover:text-brass flex items-center gap-2">
           <LogOut size={14} /> Logout
