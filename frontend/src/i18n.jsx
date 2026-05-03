@@ -65,6 +65,16 @@ const translations = {
     },
     days: { sun: "Zo", mon: "Ma", tue: "Di", wed: "Wo", thu: "Do", fri: "Vr", sat: "Za" },
     common: { loading: "Laden…", language: "Taal" },
+    banner: {
+      eyebrow: "Feestmenu",
+      message: "3-gangen Kerstmenu nu te boeken — €39.50 p.p.",
+      cta: "Reserveer",
+    },
+    mobileBar: {
+      eyebrow: "Direct boeken",
+      sub: "Reserveer uw tafel",
+      cta: "Reserveer",
+    },
   },
   en: {
     nav: { menu: "Menu", story: "Story", gallery: "Gallery", events: "Events", reserve: "Reserve", admin: "Admin" },
@@ -130,6 +140,16 @@ const translations = {
     },
     days: { sun: "Sun", mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat" },
     common: { loading: "Loading…", language: "Language" },
+    banner: {
+      eyebrow: "Festive Menu",
+      message: "Book our 3-course Christmas menu — €39.50 p.p.",
+      cta: "Reserve",
+    },
+    mobileBar: {
+      eyebrow: "Book instantly",
+      sub: "Reserve your table",
+      cta: "Book",
+    },
   },
 };
 
