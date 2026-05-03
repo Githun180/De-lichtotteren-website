@@ -1,0 +1,121 @@
+{
+  "theme_archetype": "Archetype 5 (Jewel & Luxury) - Dark Theme",
+  "brand_identity": {
+    "name": "Grand Café de Lichttoren",
+    "location": "Eindhoven, Netherlands",
+    "vibe": "Modern Industrial, Upscale, Historic, Warm Atmospheric, Architectural",
+    "design_principles": [
+      "Emotion First: Evoke the feeling of warm, dim lighting in a historic Philips industrial building.",
+      "Negative Space: Use generous padding (p-12, p-24) to frame content luxuriously.",
+      "Asymmetric Editorial: Break away from generic centered layouts. Use left-aligned typography with offset image blocks."
+    ]
+  },
+  "colors": {
+    "background": "#0E0E0F",
+    "surface": "#14141A",
+    "primary": "#B5894A",
+    "primary_hover": "#C9A35E",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "text_muted": "#71717A",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "glass_bg": "rgba(20, 20, 26, 0.6)",
+    "overlay": "rgba(0, 0, 0, 0.5)"
+  },
+  "typography": {
+    "primary_font": "Playfair Display",
+    "secondary_font": "Manrope",
+    "rules": {
+      "h1": "font-serif text-5xl md:text-6xl tracking-tighter leading-none text-white",
+      "h2": "font-serif text-3xl md:text-4xl tracking-tight leading-tight text-white",
+      "h3": "font-serif text-2xl md:text-3xl tracking-tight text-white",
+      "body": "font-sans text-base md:text-lg text-secondary leading-relaxed",
+      "labels": "font-sans text-xs uppercase tracking-[0.2em] text-primary"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_padding": "py-24 md:py-32",
+    "grid_modes": {
+      "editorial_split": "grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-24 items-center",
+      "bento_gallery": "grid grid-cols-1 md:grid-cols-4 gap-4"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#B5894A] text-[#0E0E0F] hover:bg-[#C9A35E] rounded-none px-8 py-4 uppercase tracking-[0.15em] text-sm font-semibold transition-colors duration-300",
+      "outline": "border border-[#B5894A] text-[#B5894A] hover:bg-[#B5894A] hover:text-[#0E0E0F] rounded-none px-8 py-4 uppercase tracking-[0.15em] text-sm font-semibold transition-colors duration-300"
+    },
+    "inputs": "bg-transparent border-b border-white/20 rounded-none px-0 py-3 text-white placeholder:text-white/40 focus:outline-none focus:border-[#B5894A] focus:ring-0 transition-colors",
+    "cards": "bg-[#14141A] border border-white/5 rounded-none p-8 hover:border-[#B5894A]/30 transition-colors duration-500",
+    "header": "fixed top-0 w-full z-50 bg-[#0E0E0F]/80 backdrop-blur-xl border-b border-white/5 transition-all duration-300",
+    "shadcn_overrides": "Do not use default Shadcn rounded corners or default zinc borders. Override to rounded-none and use border-white/10. For form elements (Select, Calendar), use solid #14141A backgrounds to avoid transparent overlay issues."
+  },
+  "media": {
+    "logo": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/84656b5b-482b-4c1d-9105-b370a55a3cc2/images/4925e81ee83ebb0abfa317094d2e745126ea70f7ffe2bddcf7a992b65d0ae21c.png",
+      "description": "Warm brass lighthouse motif against charcoal."
+    },
+    "hero_exterior": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/84656b5b-482b-4c1d-9105-b370a55a3cc2/images/81b8703b8135e593fb3c4fde14e4091082a8c4a196c51a89c6cd26e47c8a5f88.png",
+      "description": "Atmospheric evening shot of the historic Lichttoren building."
+    },
+    "food_specialty": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/84656b5b-482b-4c1d-9105-b370a55a3cc2/images/18f3eea48eecccd36a005e4a206cd0f07e3e9cd36bb2c4feaad4152b6431fb11.png",
+      "description": "High-end flatbread on dark slate."
+    },
+    "interior_1": {
+      "url": "https://images.unsplash.com/photo-1526069631228-723c945bea6b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHx1cHNjYWxlJTIwaW5kdXN0cmlhbCUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMHdhcm0lMjBsaWdodGluZ3xlbnwwfHx8fDE3Nzc3OTg0MzJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Industrial upscale dining space with hanging vines."
+    },
+    "interior_2": {
+      "url": "https://images.unsplash.com/photo-1560089910-71cde6d046b2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHw0fHx1cHNjYWxlJTIwaW5kdXN0cmlhbCUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMHdhcm0lMjBsaWdodGluZ3xlbnwwfHx8fDE3Nzc3OTg0MzJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Architectural restaurant interior."
+    },
+    "food_plated": {
+      "url": "https://images.unsplash.com/photo-1675670601305-3e04ec45430f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwzfHxmaW5lJTIwZGluaW5nJTIwcGxhdGVkJTIwZm9vZCUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3Nzc5ODQzMnww&ixlib=rb-4.1.0&q=85",
+      "description": "Dark fine dining plated dish."
+    }
+  },
+  "pages_and_sections": [
+    {
+      "name": "Navigation & Header",
+      "details": "Glassmorphism header (bg-[#0E0E0F]/80, backdrop-blur-md). Includes Logo, Links (Menu, Story, Gallery), Language Toggle (EN/NL), and a prominent 'Book a Table' CTA button. Must be sticky."
+    },
+    {
+      "name": "Hero Section",
+      "details": "Full-bleed background image (`hero_exterior`), with a subtle linear gradient overlay (bg-black/40 to transparent) to ensure text readability. Asymmetric layout: text blocks aligned to the left/bottom left. Hero text: 'Experience the Culinary Heritage of Eindhoven'."
+    },
+    {
+      "name": "About / Story Section",
+      "details": "Split layout (md:col-span-5 text, md:col-span-7 image). Highlighting the historic Philips lightbulb factory heritage. Use `interior_1` image. Typography must reflect editorial print."
+    },
+    {
+      "name": "Menu Showcase",
+      "details": "CMS-driven lists for Lunch, Flatbreads, Burgers, Salads, Grill, Steaks, 3-Course, Kids. Dark minimalist list layout with dotted line or spacing separating item name and price. Incorporate `food_specialty` image to the side."
+    },
+    {
+      "name": "Reservation System",
+      "details": "A premium, distraction-free booking form block. Use customized Shadcn Select (Time/Party Size), Calendar (Date), and Input fields (Name, Email, Phone, Requests). Do not look like a generic SaaS form; use custom inputs style."
+    },
+    {
+      "name": "Gallery / Atmosphere",
+      "details": "Bento-style asymmetric image grid using `interior_2`, `food_plated`, etc. Subtle image scale effect on hover (`hover:scale-105 transition-transform duration-700`)."
+    },
+    {
+      "name": "Footer",
+      "details": "Massive padding (`py-32`). Left: Large text 'Grand Café de Lichttoren'. Right: Group events contact info, opening hours, location (Lichttoren 6, 5611 BJ Eindhoven)."
+    }
+  ],
+  "motion_and_interactions": {
+    "page_load": "Use Framer Motion to stagger-reveal elements. Text lines mask up from bottom (`translate-y-8 opacity-0` to `translate-y-0 opacity-1`).",
+    "hover_states": "Buttons use tracking expansion or background slide. Images scale slowly. Cards get a slight brass border glow."
+  },
+  "instructions_to_main_agent": {
+    "libraries": "Install and use `framer-motion` for reveals. Install `lucide-react` for minimal icons. Use `shadcn/ui` for forms/menus but heavily strip out default styles via Tailwind.",
+    "testing": "All interactive elements, buttons, inputs, and forms MUST include `data-testid` attributes (e.g., `data-testid='reservation-submit-button'`, `data-testid='lang-toggle'`).",
+    "theme_setup": "Extend tailwind.config.js with custom colors (charcoal base, brass primary). Apply base dark mode globally. Do not use generic 'blue/purple' active states.",
+    "accessibility": "Ensure brass-on-charcoal text contrast is readable. Maintain focus states using brass ring (not blue).",
+    "file_structure": "This guide targets React .js (.jsx) frontend files, not .tsx. Set up Shadcn properly for .js if required, or simply build Tailwind components referencing these tokens."
+  }
+}
