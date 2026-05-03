@@ -55,7 +55,7 @@ export default function Footer() {
             <div className="text-xs uppercase tracking-[0.3em] text-brass mb-5">{t.footer.contact}</div>
             <ul className="space-y-4 text-sm text-white/70">
               <li className="flex gap-3"><MapPin size={16} className="text-brass mt-0.5 flex-shrink-0" /><span>{t.footer.addressLine}</span></li>
-              <li className="flex gap-3"><Phone size={16} className="text-brass mt-0.5 flex-shrink-0" /><a href="tel:+31402668000" className="hover:text-brass">+31 (0)40 266 8000</a></li>
+              <li className="flex gap-3"><Phone size={16} className="text-brass mt-0.5 flex-shrink-0" /><a href="tel:+31402002140" className="hover:text-brass">040 200 2140</a></li>
               <li className="flex gap-3"><Mail size={16} className="text-brass mt-0.5 flex-shrink-0" /><a href="mailto:info@delichttoren.nl" className="hover:text-brass">info@delichttoren.nl</a></li>
             </ul>
             <div className="mt-6 aspect-[16/9] overflow-hidden border border-white/10">

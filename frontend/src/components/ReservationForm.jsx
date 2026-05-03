@@ -49,7 +49,7 @@ export default function ReservationForm() {
 
             <div className="mt-12 pt-8 border-t border-white/10 space-y-3">
               <div className="text-xs uppercase tracking-[0.2em] text-white/40">{t.footer.contact}</div>
-              <a href="tel:+31402668000" className="block text-white text-lg hover:text-brass transition-colors" data-testid="phone-link">+31 (0)40 266 8000</a>
+              <a href="tel:+31402002140" className="block text-white text-lg hover:text-brass transition-colors" data-testid="phone-link">040 200 2140</a>
               <a href="mailto:info@delichttoren.nl" className="block text-white/70 text-sm hover:text-brass transition-colors">info@delichttoren.nl</a>
             </div>
           </div>
